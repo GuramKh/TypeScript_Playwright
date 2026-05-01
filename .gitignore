@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Playwright browsers (too large to push — re-installed via npx playwright install)
+.playwright/
+
+# Test output artifacts
+test-results/
+allure-results/
+allure-report/
+playwright-report/
+
+# Screenshots and videos captured during runs
+screenshots/
+videos/
+
+# TypeScript compiled output
+dist/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
